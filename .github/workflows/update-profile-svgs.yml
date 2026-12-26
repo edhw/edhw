@@ -1,0 +1,69 @@
+name: Update Profile SVGs
+
+on:
+  schedule:
+    # Weekly refresh every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      allow_public_only:
+        description: "Allow running with default GITHUB_TOKEN (public repositories only) if PROFILE_STATS_TOKEN is not configured"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-svgs
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Refresh profile SVG assets
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Verify token configuration
+        id: token_check
+        env:
+          HAS_PAT: ${{ secrets.PROFILE_STATS_TOKEN != '' }}
+          ALLOW_PUBLIC_ONLY: ${{ inputs.allow_public_only || false }}
+        run: |
+          if [ "$HAS_PAT" != "true" ] && [ "$ALLOW_PUBLIC_ONLY" != "true" ]; then
+            echo "::warning::Secret PROFILE_STATS_TOKEN is not configured. Skipping refresh to avoid overwriting full (public + private) metrics with public-only data. Add a PAT with 'repo' scope as secret PROFILE_STATS_TOKEN, or run locally with 'node scripts/generate-svgs.mjs'."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.token_check.outputs.skip != 'true'
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        if: steps.token_check.outputs.skip != 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate dark and light SVGs
+        if: steps.token_check.outputs.skip != 'true'
+        env:
+          PROFILE_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+        run: node scripts/generate-svgs.mjs
+
+      - name: Commit and push updated SVGs
+        if: steps.token_check.outputs.skip != 'true'
+        run: |
+          if git diff --quiet assets/; then
+            echo "No SVG changes detected."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          git commit -m "chore: refresh profile SVGs [skip ci]"
+          git push

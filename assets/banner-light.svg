@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="184" viewBox="0 0 880 184" fill="none" role="img" aria-label="Eduardo (@edhw) — IT &amp; Systems Analyst  ·  Infrastructure, Dev, AI &amp; Automation">
+  <defs>
+    <linearGradient id="banner-light-bg" x1="0" y1="0" x2="880" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F9FC"/>
+    </linearGradient>
+    <radialGradient id="banner-light-glow" cx="760" cy="78" r="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="banner-light-accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="65%" stop-color="#0369A1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="banner-light-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#CBD5E1" opacity="0.52"/>
+    </pattern>
+    <linearGradient id="banner-light-dot-fade" x1="480" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+      <stop offset="45%" stop-color="white" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="white" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="banner-light-dot-mask">
+      <rect x="480" y="0" width="400" height="184" fill="url(#banner-light-dot-fade)"/>
+    </mask>
+    <clipPath id="banner-light-clip">
+      <rect x="0.5" y="0.5" width="879" height="183" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#banner-light-clip)">
+    <rect width="880" height="184" fill="url(#banner-light-bg)"/>
+    <rect width="880" height="184" fill="url(#banner-light-glow)"/>
+    <rect x="480" y="0" width="400" height="184" fill="url(#banner-light-dots)" mask="url(#banner-light-dot-mask)"/>
+
+    <!-- Subtle top accent hairline -->
+    <rect x="0" y="0" width="880" height="2.5" fill="url(#banner-light-accent-line)"/>
+
+    <!-- Minimal infrastructure topology motif on the right -->
+    <g opacity="0.92">
+      <!-- Connecting links -->
+      <line x1="658" y1="54" x2="742" y2="42" stroke="#DCE4EE" stroke-width="1.25"/>
+      <line x1="658" y1="54" x2="722" y2="104" stroke="#0284C7" stroke-width="1.25" stroke-opacity="0.55"/>
+      <line x1="742" y1="42" x2="818" y2="74" stroke="#0284C7" stroke-width="1.25" stroke-opacity="0.55"/>
+      <line x1="722" y1="104" x2="818" y2="74" stroke="#DCE4EE" stroke-width="1.25"/>
+      <line x1="722" y1="104" x2="788" y2="140" stroke="#0284C7" stroke-width="1.25" stroke-opacity="0.45"/>
+      <line x1="818" y1="74" x2="788" y2="140" stroke="#DCE4EE" stroke-width="1.25"/>
+      <line x1="658" y1="54" x2="640" y2="128" stroke="#DCE4EE" stroke-width="1.25" stroke-dasharray="3 3"/>
+      <line x1="640" y1="128" x2="722" y2="104" stroke="#DCE4EE" stroke-width="1.25"/>
+
+      <!-- Topology nodes -->
+      <g transform="translate(658, 54)">
+        <circle r="13" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1.25"/>
+        <rect x="-5" y="-4" width="10" height="3" rx="1" fill="#64748B"/>
+        <rect x="-5" y="1" width="10" height="3" rx="1" fill="#64748B"/>
+      </g>
+
+      <g transform="translate(742, 42)">
+        <circle r="12" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1.25"/>
+        <circle r="3.5" fill="#0284C7" opacity="0.85"/>
+      </g>
+
+      <g transform="translate(722, 104)">
+        <circle r="16" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5"/>
+        <circle r="7" fill="#0284C7" opacity="0.16"/>
+        <circle r="3.2" fill="#0284C7"/>
+      </g>
+
+      <g transform="translate(818, 74)">
+        <circle r="14" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1.25"/>
+        <path d="M-4.5 0 L-1.5 3 L4.5 -3" stroke="#10B981" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <g transform="translate(640, 128)">
+        <circle r="10" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1.25"/>
+        <circle r="2.8" fill="#64748B"/>
+      </g>
+
+      <g transform="translate(788, 140)">
+        <circle r="11" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1.25"/>
+        <circle r="3" fill="#0284C7" opacity="0.75"/>
+      </g>
+    </g>
+
+    <!-- Eyebrow metadata -->
+    <g transform="translate(34, 34)">
+      <circle cx="4" cy="4" r="3.5" fill="#10B981"/>
+      <text x="15" y="8" fill="#64748B" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.8">BRAZIL  ·  EDHW.COM.BR</text>
+    </g>
+
+    <!-- Primary identity -->
+    <text x="34" y="83" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Eduardo</text>
+
+    <!-- Handle pill -->
+    <g transform="translate(178, 59)">
+      <rect width="62" height="24" rx="12" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="1"/>
+      <text x="31" y="16" text-anchor="middle" fill="#0369A1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600">@edhw</text>
+    </g>
+
+    <!-- Role subtitle -->
+    <text x="34" y="110" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500">IT &amp; Systems Analyst  ·  Infrastructure, Dev, AI &amp; Automation</text>
+
+    <!-- Focus pillars -->
+    
+    <g transform="translate(34, 130)">
+      <rect width="114" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="57" y="17" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">Infrastructure</text>
+    </g>
+    <g transform="translate(156, 130)">
+      <rect width="98" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="49" y="17" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">Networking</text>
+    </g>
+    <g transform="translate(262, 130)">
+      <rect width="128" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="64" y="17" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">AI &amp; Automation</text>
+    </g>
+    <g transform="translate(398, 130)">
+      <rect width="120" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="60" y="17" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">Full-Stack Dev</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="879" height="183" rx="12" stroke="#D0DBE8" stroke-width="1"/>
+</svg>
